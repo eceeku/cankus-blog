@@ -1,11 +1,3 @@
-<!DOCTYPE html>, <head> ve <body> etiketlerini açar;
- * sayfa gövdesi bitince footer.php bunları kapatır.
- */
-if (session_status() === PHP_SESSION_NONE) {
-    session_start();
-}
-$sayfaBaslik = $sayfaBaslik ?? 'Cankuş ile Kankuş';
-?>
 <!DOCTYPE html>
 <html lang="tr" data-tema="">
 <head>
