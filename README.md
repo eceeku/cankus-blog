@@ -11,7 +11,7 @@
 
 ## Canlı Ön Yüz
 
-[Güncel canlı siteyi açın](https://eceeku.github.io/cankus-blog/?v=final) — PHP/MySQL işlemleri için yerel XAMPP kurulumu gereklidir.
+[Güncel canlı siteyi açın](https://eceeku.github.io/cankus-blog/?v=20261221-final) — PHP/MySQL işlemleri için yerel XAMPP kurulumu gereklidir.
 
 ![Canlı ana sayfa ekran görüntüsü](ekran-goruntusu.jpg)
 
@@ -194,7 +194,7 @@ cankus-blog/
 
 - **Figma Tasarım Linki:** https://www.figma.com/design/YNay5nlt93Zv77XGdWhBZi
 - **GitHub Deposu:** https://github.com/eceeku/cankus-blog
-- **Canlı Site (Hosting):** https://eceeku.github.io/cankus-blog/?v=final (GitHub Pages — HTML/CSS/JS ön yüz demosu)
+- **Canlı Site (Hosting):** https://eceeku.github.io/cankus-blog/?v=20261221-final (GitHub Pages — HTML/CSS/JS ön yüz demosu)
 - **Kaynak Kodlar:** Bu klasördeki `.html/.php/.css/.js/.sql` dosyaları
 
 ### Canlı Yayına Alma Notları

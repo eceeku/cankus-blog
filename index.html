@@ -19,7 +19,7 @@
         crossorigin="anonymous">
 
   <!-- Özel CSS3 katmanı -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261221-final">
 </head>
 <body>
 <a class="visually-hidden-focusable" href="#icerik">İçeriğe geç</a>
@@ -284,6 +284,6 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
         crossorigin="anonymous"></script>
-<script src="script.js"></script>
+<script src="script.js?v=20261221-final"></script>
 <script>document.addEventListener("submit",function(e){if(e.target.matches("form[data-dogrula]")){const valid=!e.defaultPrevented;e.preventDefault();const status=e.target.querySelector(".form-genel-hata");status.removeAttribute("style");if(valid){const p=e.target.querySelector(".form-genel-hata");p.classList.remove("gizli");p.textContent="Form doğrulandı. Bu ön yüz demosunda bilgiler sunucuya gönderilmedi.";p.style.color="var(--renk-basari)";p.style.borderColor="var(--renk-basari)";p.style.background="rgba(5,150,105,.10)";const b=e.target.querySelector("button[type=submit]");b.disabled=false;b.textContent="Formu Doğrula";}}});</script></body>
 </html>
