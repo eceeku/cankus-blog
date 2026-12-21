@@ -1,0 +1,297 @@
+<!DOCTYPE html>, <head> ve <body> etiketlerini açar;
+ * sayfa gövdesi bitince footer.php bunları kapatır.
+ */
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+$sayfaBaslik = $sayfaBaslik ?? 'Cankuş ile Kankuş';
+?>
+<!DOCTYPE html>
+<html lang="tr" data-tema="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cankuş ile Kankuş — kendi blog yazılarını kolayca oluşturup yönetebileceğin basit ve hızlı blog platformu.">
+  <meta name="author" content="Damla Şimşek, Ece Kurucu">
+  <title>Ana Sayfa — Cankuş ile Kankuş</title>
+
+  <!-- Google Fonts: Poppins (başlıklar) + Inter (metin) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 (hazır arayüz altyapısı) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous">
+
+  <!-- Özel CSS3 katmanı -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="visually-hidden-focusable" href="#icerik">İçeriğe geç</a>
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg navbar-dark site-navbar" aria-label="Ana menü">
+    <div class="container">
+      <a class="navbar-brand" href="#ana">
+        <span class="brand-mark">CK</span>
+        <span class="brand-text">Cankuş <span>ile</span> Kankuş</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#anaMenu"
+              aria-controls="anaMenu" aria-expanded="false" aria-label="Menüyü aç/kapat">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="anaMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#ana">Ana Sayfa</a></li>
+          <li class="nav-item"><a class="nav-link" href="#yazilar">Yazılar</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hakkinda">Hakkımızda &amp; SSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#iletisim">İletişim</a></li>
+          
+            <li class="nav-item"><a class="nav-link" href="#demo">Giriş</a></li>
+            <li class="nav-item"><a class="nav-link btn-kayit" href="#demo">Kayıt Ol</a></li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header><main id="icerik"><div id="ana"></div>
+
+  <!-- ============ KARŞILAMA ALANI (HERO) ============ -->
+  <section class="hero" aria-labelledby="heroBaslik">
+    <div class="container">
+      <div class="hero-icerik">
+        <div>
+          <p class="hero-etiket">Kişisel Blog Platformu</p>
+          <h1 id="heroBaslik">Yazını yaz, <span>kategorine</span> yerleştir, yayına al.</h1>
+          <p class="hero-aciklama">
+            Cankuş ile Kankuş; kayıt olup giriş yapabileceğin, blog yazısı oluşturup
+            düzenleyebileceğin ve silebileceğin sade bir web platformudur. Reklamsız,
+            hızlı ve tamamen senin kontrolünde.
+          </p>
+          <div class="hero-eylemler">
+            <a class="buton buton-dolu" href="#yazilar">Yazıları Keşfet</a>
+            
+              <a class="buton buton-ikincil" href="#demo">Ücretsiz Kayıt Ol</a>
+            
+          </div>
+        </div>
+
+        <aside class="hero-kart" aria-label="Platform istatistikleri">
+          <h3>Platform Durumu</h3>
+          <p class="metin-soluk mb-0">Sistemdeki güncel içerik özeti:</p>
+          <div class="sayac">
+            <div>
+              <strong>6</strong>
+              <small>Blog yazısı</small>
+            </div>
+            <div>
+              <strong>5</strong>
+              <small>Kategori</small>
+            </div>
+            <div>
+              <strong>3</strong>
+              <small>Kayıtlı üye</small>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="yazilar" class="bolum"><div class="container"><div class="bolum-basligi"><h2>Blog Yazıları</h2><p>Topluluk tarafından paylaşılan içerikler.</p></div><div class="d-flex flex-wrap gap-2 mb-3"><button class="buton buton-dolu aktif" data-filtre="hepsi" aria-pressed="true">Tümü</button><button class="buton buton-cerceve" data-filtre="1" aria-pressed="false">Teknoloji</button><button class="buton buton-cerceve" data-filtre="2" aria-pressed="false">Yazılım</button><button class="buton buton-cerceve" data-filtre="3" aria-pressed="false">Tasarım</button><button class="buton buton-cerceve" data-filtre="4" aria-pressed="false">Kariyer</button><button class="buton buton-cerceve" data-filtre="5" aria-pressed="false">Günlük Yaşam</button></div><p id="filtreSonuc">6 yazı listeleniyor.</p><div class="kart-izgara"><article class="kart yazi-kart" data-kategori="2"><div class="yazi-kart-ustbilgi"><span class="etiket">Yazılım</span></div><h3>Basit Bir Karakter Sayacı JavaScript ile Nasıl Yazılır?</h3><p>Metin alanına bir input olayı bağlayıp value.uzunluk değerini bir DOM elemanına yazmak yeterli. Kalan karakter sayısını göstermek …</p><details><summary class="buton buton-cerceve buton-kucuk">Devamını Oku</summary><p class="mt-3">Metin alanına bir input olayı bağlayıp value.uzunluk değerini bir DOM elemanına yazmak yeterli. Kalan karakter sayısını göstermek için sınır değerinden çıkarmak, sınır aşıldığında ise alanın rengini değiştirmek kullanıcıya anında geri bildirim verir.</p></details></article><article class="kart yazi-kart" data-kategori="4"><div class="yazi-kart-ustbilgi"><span class="etiket">Kariyer</span></div><h3>Staj Başvurusu İçin Portföy Nasıl Hazırlanır?</h3><p>Başvuru yapan adayların çoğu yalnızca CV gönderiyor. Oysa çalışan bir canlı link, düzenli commit geçmişi olan bir GitHub deposu ve…</p><details><summary class="buton buton-cerceve buton-kucuk">Devamını Oku</summary><p class="mt-3">Başvuru yapan adayların çoğu yalnızca CV gönderiyor. Oysa çalışan bir canlı link, düzenli commit geçmişi olan bir GitHub deposu ve okunabilir bir README, CV’den çok daha fazlasını anlatıyor. En az iki üç gerçek proje yeterli; önemli olan bitirmiş olmak.</p></details></article><article class="kart yazi-kart" data-kategori="3"><div class="yazi-kart-ustbilgi"><span class="etiket">Tasarım</span></div><h3>Figma Wireframe Çizerken Nelere Dikkat Ettik</h3><p>Kodlamaya başlamadan önce masaüstü ve mobil görünümü ayrı ayrı çizdik. Önce ızgara (grid), sonra tipografi, en son renkler geldi. …</p><details><summary class="buton buton-cerceve buton-kucuk">Devamını Oku</summary><p class="mt-3">Kodlamaya başlamadan önce masaüstü ve mobil görünümü ayrı ayrı çizdik. Önce ızgara (grid), sonra tipografi, en son renkler geldi. Böylece Bootstrap tarafına geçtiğimizde hangi bölümün kaç kolon olacağı çoktan belliydi.</p></details></article><article class="kart yazi-kart" data-kategori="1"><div class="yazi-kart-ustbilgi"><span class="etiket">Teknoloji</span></div><h3>Semantik HTML5 Etiketleri ile Erişilebilir Sayfa Yapısı</h3><p>Bir sayfayı div yığını yerine header, nav, main, section, article, figure ve footer etiketleriyle kurmak hem arama motorlarına hem…</p><details><summary class="buton buton-cerceve buton-kucuk">Devamını Oku</summary><p class="mt-3">Bir sayfayı div yığını yerine header, nav, main, section, article, figure ve footer etiketleriyle kurmak hem arama motorlarına hem ekran okuyuculara sayfanın yapısını anlatır. Görsellerde alt metni eksiksiz doldurmak da erişilebilirlik açısından zorunlu.</p></details></article><article class="kart yazi-kart" data-kategori="2"><div class="yazi-kart-ustbilgi"><span class="etiket">Yazılım</span></div><h3>PHP ile PDO Kullanmanın Önemi</h3><p>Veritabanı sorgularını doğrudan birleştirmek SQL Injection açıklarının en yaygın nedenidir. PDO ile hazırlıklı sorgu (prepared sta…</p><details><summary class="buton buton-cerceve buton-kucuk">Devamını Oku</summary><p class="mt-3">Veritabanı sorgularını doğrudan birleştirmek SQL Injection açıklarının en yaygın nedenidir. PDO ile hazırlıklı sorgu (prepared statement) kullandığımızda kullanıcıdan gelen veri her zaman veri olarak kalır, sorgu parçasına dönüşemez. Bu projede tüm sorgular PDO ile hazırlanmış ve bağlamalı (bind) olarak çalıştırılmıştır.</p></details></article><article class="kart yazi-kart" data-kategori="5"><div class="yazi-kart-ustbilgi"><span class="etiket">Günlük Yaşam</span></div><h3>Blog Sitemizi Neden Yaptık?</h3><p>İçerik paylaşım platformlarının çoğu reklam dolu ve karmaşık. Biz de bu projede kullanıcının kendi yazısını oluşturup düzenleyebil…</p><details><summary class="buton buton-cerceve buton-kucuk">Devamını Oku</summary><p class="mt-3">İçerik paylaşım platformlarının çoğu reklam dolu ve karmaşık. Biz de bu projede kullanıcının kendi yazısını oluşturup düzenleyebildiği, sade ve hızlı bir blog sistemi kurmayı hedefledik. Böylece içerik üretmek kolaylaşıyor, kullanıcı kontrolü artıyor ve yazılar kategori kategori düzenli kalıyor.</p></details></article></div></div></section>
+
+  <!-- ==== HAKKIMIZDA ==== -->
+  <section id="hakkinda" class="bolum" aria-labelledby="hakkimizdaBaslik">
+    <div class="container">
+      <div class="bolum-basligi">
+        <h2 id="hakkimizdaBaslik">Hakkımızda</h2>
+        <p>Cankuş ile Kankuş, İzmir Konak Meslek Yüksekokulu Bilgisayar Programcılığı projesidir.</p>
+      </div>
+
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-8">
+          <article class="icerik-kutusu">
+            <h3>Projenin amacı</h3>
+            <p>
+              İçerik paylaşım platformlarının çoğu reklam dolu, karmaşık ve kullanıcıya sınırlı özgürlük
+              tanıyor. Bu projede amaç; kayıt olup giriş yapabileceğin, blog yazısı oluşturup
+              düzenleyebileceğin ve silebileceğin, yazılarını kategorilere ayırarak düzenli tutabileceğin
+              <strong>basit, hızlı ve kullanıcı dostu</strong> bir web platformu kurmak.
+            </p>
+
+            <h3 class="mt-4">Kapsam dahilinde</h3>
+            <ul>
+              <li>Kullanıcı kayıt ve giriş sistemi</li>
+              <li>Blog yazısı ekleme, düzenleme ve silme</li>
+              <li>Yazı listeleme ve detay sayfası</li>
+              <li>Kategori sistemi ve kategoriye göre filtreleme</li>
+              <li>Admin paneli (kullanıcı ve yazı yönetimi)</li>
+            </ul>
+
+            <h3 class="mt-4">Kullanılan teknolojiler</h3>
+            <p>
+              Semantik HTML5 · CSS3 (Flexbox, CSS Grid, Media Queries) · Bootstrap 5 ·
+              JavaScript (DOM manipülasyonu) · PHP (PDO) · MySQL · Git / GitHub
+            </p>
+
+            <h3 class="mt-4">Güvenlik önlemleri</h3>
+            <ul>
+              <li>Şifreler <code>password_hash()</code> ile hashlenerek saklanır</li>
+              <li>SQL Injection’a karşı PDO hazırlıklı sorgular kullanılır</li>
+              <li>Oturum (session) yönetimi ve giriş zorunluluğu uygulanır</li>
+              <li>XSS saldırılarına karşı çıktılar <code>htmlspecialchars()</code> ile süzülür</li>
+              <li>Yetkisiz erişim engellenir; formlar CSRF tokenı ile korunur</li>
+            </ul>
+          </article>
+        </div>
+
+        </div></div></section><section class="bolum"><div class="container"><div class="bolum-basligi"><h2>Sıkça Sorulan Sorular</h2></div><div class="sss-liste"><article class="sss-oge"><h3><button type="button" class="sss-soru" aria-expanded="false"><span>Siteye üye olmak ücretli mi?</span><span class="sss-isaret">+</span></button></h3><div class="sss-cevap"><p>Hayır. Kayıt olmak ve blog yazısı oluşturmak tamamen ücretsizdir. Yalnızca ad, e-posta ve şifre ile hesap oluşturman yeterlidir.</p></div></article><article class="sss-oge"><h3><button type="button" class="sss-soru" aria-expanded="false"><span>Şifrelerim sistemde nasıl saklanıyor?</span><span class="sss-isaret">+</span></button></h3><div class="sss-cevap"><p>Şifreler hiçbir zaman düz metin olarak tutulmaz. Kayıt sırasında password_hash() fonksiyonu ile geri döndürülemez biçimde hashlenir, giriş sırasında password_verify() ile karşılaştırılır.</p></div></article><article class="sss-oge"><h3><button type="button" class="sss-soru" aria-expanded="false"><span>Yazımı yayınladıktan sonra düzenleyebilir miyim?</span><span class="sss-isaret">+</span></button></h3><div class="sss-cevap"><p>Evet. Panelim sayfasındaki “Yazılarım” listesinden her yazının yanındaki Düzenle düğmesiyle başlığı, kategoriyi ve içeriği güncelleyebilirsin.</p></div></article><article class="sss-oge"><h3><button type="button" class="sss-soru" aria-expanded="false"><span>Yazımı kimler silebilir?</span><span class="sss-isaret">+</span></button></h3><div class="sss-cevap"><p>Bir yazıyı yalnızca kendi sahibi ve sistem yöneticisi (admin) silebilir. Başka bir üyenin yazısını silme yetkisi bulunmaz.</p></div></article><article class="sss-oge"><h3><button type="button" class="sss-soru" aria-expanded="false"><span>SQL Injection ve XSS gibi açıklara karşı ne yapıldı?</span><span class="sss-isaret">+</span></button></h3><div class="sss-cevap"><p>Tüm veritabanı sorguları PDO hazırlıklı sorgular (prepared statement) ile çalıştırılır ve veriler bağlamalı (bind) olarak gönderilir. Ekrana basılan tüm veriler htmlspecialchars() süzgecinden geçirilir; formlar CSRF tokenı ile korunur.</p></div></article><article class="sss-oge"><h3><button type="button" class="sss-soru" aria-expanded="false"><span>Site mobil telefonlarda nasıl görünüyor?</span><span class="sss-isaret">+</span></button></h3><div class="sss-cevap"><p>Arayüz Bootstrap 5 ızgarası ve CSS media query kurallarıyla geliştirildi. Masaüstü, tablet ve mobil genişliklerde yatay taşma olmadan uyumlu çalışır.</p></div></article></div></div></section><section id="demo" class="bolum"><div class="container"><div class="icerik-kutusu"><h3>Canlı ön yüz demosu</h3><p>GitHub Pages üzerinde HTML, CSS ve JavaScript çalışır. Kayıt, giriş, veritabanı işlemleri ve PHP form gönderimi için depodaki tam projeyi PHP/MySQL ortamında çalıştırın. Bu demoda bilgileriniz sunucuya gönderilmez.</p><a class="buton buton-dolu" href="https://github.com/eceeku/cankus-blog">Kaynak kodları</a></div></div></section>
+  <section id="iletisim" class="bolum">
+    <div class="container">
+      <div class="bolum-basligi">
+        <h2>İletişim &amp; Teklif Formu</h2>
+        <p>Sorularını, önerilerini veya iş birliği tekliflerini bize yazabilirsin.</p>
+      </div>
+
+      
+
+      <div class="row g-4">
+        <!-- ==== FORM ==== -->
+        <div class="col-lg-7">
+          <div class="icerik-kutusu">
+            <!-- İstemci doğrulaması: boş alan + e-posta formatı + DOM hata mesajları -->
+            <form action="#" data-dogrula novalidate>
+              
+
+              <p class="form-genel-hata gizli" role="alert"></p>
+
+              <div class="form-satir">
+                <label class="form-etiket" for="ad">Ad Soyad *</label>
+                <input class="form-girdi" type="text" id="ad" name="ad" data-kural="uzunluk"
+                       placeholder="Örn. Ad Soyad" required>
+                <span class="form-hata" id="adHata"></span>
+              </div>
+
+              <div class="form-satir">
+                <label class="form-etiket" for="email">E-posta *</label>
+                <input class="form-girdi" type="email" id="email" name="email" data-kural="eposta"
+                       placeholder="ad@site.com" required>
+                <span class="form-hata" id="emailHata"></span>
+              </div>
+
+              <div class="form-satir">
+                <label class="form-etiket" for="telefon">Telefon (isteğe bağlı)</label>
+                <input class="form-girdi" type="tel" id="telefon" name="telefon" data-kural="telefon"
+                       placeholder="0555 000 00 00">
+                <span class="form-hata" id="telefonHata"></span>
+              </div>
+
+              <div class="form-satir">
+                <label class="form-etiket" for="konu">Konu *</label>
+                <select class="form-girdi" id="konu" name="konu" required>
+                  <option value="">Konu seçiniz…</option>
+                  <option value="Genel Bilgi">Genel Bilgi</option>
+                  <option value="Teknik Destek">Teknik Destek</option>
+                  <option value="İş Birliği / Teklif">İş Birliği / Teklif</option>
+                  <option value="Hata Bildirimi">Hata Bildirimi</option>
+                </select>
+                <span class="form-hata" id="konuHata"></span>
+              </div>
+
+              <div class="form-satir">
+                <label class="form-etiket" for="mesaj">Mesajınız *</label>
+                <textarea class="form-girdi" id="mesaj" name="mesaj" rows="6" data-kural="uzunluk"
+                          maxlength="1000" data-sayac="mesajSayac"
+                          placeholder="En az 10 karakter yazın…" required></textarea>
+                <span class="karakter-sayaci" id="mesajSayac"></span>
+                <span class="form-hata" id="mesajHata"></span>
+              </div>
+
+              <div class="form-satir">
+                <label class="d-flex align-items-center gap-2" for="onay">
+                  <input type="checkbox" id="onay" name="onay" required>
+                  <span>Bu formun yalnızca ön yüz demosu olduğunu anlıyorum. *</span>
+                </label>
+                <span class="form-hata" id="onayHata"></span>
+              </div>
+
+              <button class="buton buton-dolu" type="submit">Formu Doğrula</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- ==== İLETİŞİM BİLGİLERİ ==== -->
+        <div class="col-lg-5">
+          <div class="icerik-kutusu mb-4">
+            <h3>İletişim Bilgileri</h3>
+            <address class="footer-adres metin-soluk" style="color:var(--renk-metin-soluk);">
+              İzmir Konak Meslek Yüksekokulu<br>
+              Bilgisayar Programcılığı Programı<br>
+              Konak / İzmir<br>
+              <a href="mailto:info@cankus-kankus.local">info@cankus-kankus.local</a>
+            </address>
+          </div>
+
+          <div class="icerik-kutusu">
+            <h3>Form nasıl işleniyor?</h3>
+            <ol class="metin-soluk">
+              <li>Alanlar tarayıcıda JavaScript ile doğrulanır.</li>
+              <li>Geçerli veri <code>POST</code> yöntemiyle <code>islem.php</code> dosyasına gider.</li>
+              <li>PHP tarafında <code>trim()</code> ve <code>htmlspecialchars()</code> süzgeçlerinden geçer.</li>
+              <li>Kayıt <code>kayitlar.txt</code> dosyasına eklenir.</li>
+              <li>Kullanıcıya gönderdiği bilgileri özetleyen onay sayfası döner.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main><footer class="site-footer">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-lg-5 col-md-6">
+        <h3 class="footer-baslik">Cankuş ile Kankuş</h3>
+        <p class="footer-metin">
+          Kendi yazılarını kolayca oluşturup yönetebileceğin basit ve hızlı blog platformu.
+          İzmir Konak Meslek Yüksekokulu Bilgisayar Programcılığı projesi olarak geliştirildi.
+        </p>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h3 class="footer-baslik">Sayfalar</h3>
+        <ul class="footer-liste">
+          <li><a href="#ana">Ana Sayfa</a></li>
+          <li><a href="#yazilar">Yazılar</a></li>
+          <li><a href="#hakkinda">Hakkımızda &amp; SSS</a></li>
+          <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-12">
+        <h3 class="footer-baslik">İletişim</h3>
+        <address class="footer-adres">
+          İzmir Konak Meslek Yüksekokulu<br>
+          Bilgisayar Programcılığı Programı<br>
+          Konak / İzmir<br>
+          <a href="mailto:info@cankus-kankus.local">info@cankus-kankus.local</a>
+        </address>
+      </div>
+    </div>
+    <p class="footer-alt">
+      &copy; 2026 Cankuş ile Kankuş &mdash; Damla Şimşek &amp; Ece Kurucu.
+      İnternet Programcılığı dersi proje ödevi.
+    </p>
+  </div>
+</footer>
+
+<button type="button" class="tema-buton" id="temaButon" aria-pressed="false" aria-label="Karanlık tema geçişi">
+  <span id="temaIkon" aria-hidden="true">🌙</span>
+  <span id="temaYazi">Karanlık</span>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+<script src="script.js"></script>
+<script>document.addEventListener("submit",function(e){if(e.target.matches("form[data-dogrula]")){const valid=!e.defaultPrevented;e.preventDefault();if(valid){const p=e.target.querySelector(".form-genel-hata");p.classList.remove("gizli");p.textContent="Form doğrulandı. Bu ön yüz demosunda bilgiler sunucuya gönderilmedi.";}}});</script></body>
+</html>

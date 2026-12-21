@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /panel.php
+Disallow: /admin.php
+Disallow: /profil.php
+Disallow: /yazi_ekle.php
+Disallow: /yazi_duzenle.php
+Disallow: /yazi_sil.php
+Disallow: /kullanici_sil.php
+Disallow: /islem.php
+Disallow: /kayitlar.txt
