@@ -100,10 +100,8 @@ cankus-blog/
 ├── veritabani.sql         Veritabanı kurulum dosyası
 ├── kayitlar.txt           Form kayıtları (çalışma anında oluşur)
 ├── robots.txt             Arama motoru yönergesi
-├── css/
-│   └── style.css          Özel CSS3 katmanı (değişkenler, Grid, Media Queries)
-├── js/
-│   └── script.js          DOM manipülasyonları ve form doğrulama
+├── style.css          Özel CSS3 katmanı (değişkenler, Grid, Media Queries)
+├── script.js          DOM manipülasyonları ve form doğrulama
 └── README.md
 ```
 
@@ -188,7 +186,7 @@ cankus-blog/
 
 - **Figma Tasarım Linki:** https://www.figma.com/design/YNay5nlt93Zv77XGdWhBZi
 - **GitHub Deposu:** https://github.com/eceeku/cankus-blog
-- **Canlı Site (Hosting):** GitHub Pages ön yüz demosu (yayın doğrulaması bekleniyor).
+- **Canlı Site (Hosting):** https://eceeku.github.io/cankus-blog/ (GitHub Pages — HTML/CSS/JS ön yüz demosu)
 - **Kaynak Kodlar:** Bu klasördeki `.html/.php/.css/.js/.sql` dosyaları
 
 ### Canlı Yayına Alma Notları
