@@ -447,7 +447,7 @@ table.tablo tbody tr:hover { background: rgba(20, 184, 166, .05); }
 
 @media (max-width: 480px) {
   body { font-size: .96rem; }
-  .brand-text { display: none; }
+  .brand-text { display: inline; font-size: .92rem; }
   .buton { width: 100%; justify-content: center; }
   .hero-eylemler { flex-direction: column; }
   .tema-buton { right: .8rem; bottom: .8rem; padding: .6rem .9rem; }

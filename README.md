@@ -9,6 +9,12 @@
 
 ---
 
+## Canlı Ön Yüz
+
+[Güncel canlı siteyi açın](https://eceeku.github.io/cankus-blog/?v=final) — PHP/MySQL işlemleri için yerel XAMPP kurulumu gereklidir.
+
+![Canlı ana sayfa ekran görüntüsü](ekran-goruntusu.jpg)
+
 ## 1. Projenin Amacı
 
 Kullanıcıların kendi düşüncelerini, deneyimlerini ve bilgilerini paylaşabilecekleri
@@ -41,10 +47,10 @@ basit ve hızlı bir web platformu."*
 
 | Öğe | Değer |
 | --- | --- |
-| Ana renk | `#6C4AB6` (mor) |
-| Ana renk (koyu) | `#4B2E83` |
-| İkincil renk | `#F2994A` (turuncu) |
-| Zemin rengi | `#F7F4FC` |
+| Ana renk | `#14B8A6` (turkuvaz) |
+| Ana renk (koyu) | `#0D9488` |
+| İkincil renk | `#F59E0B` (amber) |
+| Zemin rengi | `#F0FDFA` |
 | Başlık yazı tipi | Poppins (Google Fonts) |
 | Metin yazı tipi | Inter (Google Fonts) |
 
@@ -72,7 +78,7 @@ basit ve hızlı bir web platformu."*
 | Üye | `damla@cankus.local` | `damla123` |
 | Üye | `ece@cankus.local` | `ece123` |
 
-> Şifreler `password_hash()` ile üretilmiş hash değerleridir; veritabanında düz metin şifre yoktur.
+> Bu örnek hesaplar sadece yerel geliştirme ve ödev demosu içindir. Veritabanında ayrı bcrypt hash değerleri bulunur; gerçek sunucuya geçmeden önce örnek hesapları kaldırın veya şifrelerini değiştirin.
 
 ## 5. Proje Dosya Yapısı
 
@@ -102,6 +108,8 @@ cankus-blog/
 ├── robots.txt             Arama motoru yönergesi
 ├── style.css          Özel CSS3 katmanı (değişkenler, Grid, Media Queries)
 ├── script.js          DOM manipülasyonları ve form doğrulama
+├── index.html             GitHub Pages statik arayüzü
+├── ekran-goruntusu.jpg    Canlı site ekran görüntüsü
 └── README.md
 ```
 
@@ -186,7 +194,7 @@ cankus-blog/
 
 - **Figma Tasarım Linki:** https://www.figma.com/design/YNay5nlt93Zv77XGdWhBZi
 - **GitHub Deposu:** https://github.com/eceeku/cankus-blog
-- **Canlı Site (Hosting):** https://eceeku.github.io/cankus-blog/ (GitHub Pages — HTML/CSS/JS ön yüz demosu)
+- **Canlı Site (Hosting):** https://eceeku.github.io/cankus-blog/?v=final (GitHub Pages — HTML/CSS/JS ön yüz demosu)
 - **Kaynak Kodlar:** Bu klasördeki `.html/.php/.css/.js/.sql` dosyaları
 
 ### Canlı Yayına Alma Notları
@@ -205,4 +213,4 @@ Bu proje, ödev yönergesindeki **özgünlük kuralına** uygun olarak sıfırda
 Hazır tam sayfa şablon (template) kullanılmamıştır; marka adı, içerik ve renk paleti
 grup tarafından belirlenmiştir.
 
-© 2026 Cankuş ile Kankuş — Damla Şimşek & Ece Karucu
+© 2026 Cankuş ile Kankuş — Damla Şimşek & Ece Kurucu

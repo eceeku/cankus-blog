@@ -168,8 +168,9 @@
       hataGoster(alan, 'Geçerli bir e-posta adresi girin (örn. ad@site.com).');
       return false;
     }
-    if (tur === 'uzunluk' && deger.length < 10) {
-      hataGoster(alan, 'Lütfen en az 10 karakter yazın.');
+    const minUzunluk = Number(alan.getAttribute('minlength') || ({ad:3, baslik:5, icerik:20, mesaj:10, sifre:6}[alan.name] || 10));
+    if (tur === 'uzunluk' && Array.from(deger).length < minUzunluk) {
+      hataGoster(alan, 'Lütfen en az ' + minUzunluk + ' karakter yazın.');
       return false;
     }
     if (tur === 'telefon' && !/^[0-9\s()+-]{10,20}$/.test(deger)) {

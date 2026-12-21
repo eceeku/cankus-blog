@@ -66,9 +66,9 @@ INSERT INTO Kategoriler (kategori_adi) VALUES
   ('Günlük Yaşam');
 
 INSERT INTO Kullanicilar (ad, email, sifre, rol) VALUES
-  ('Sistem Yöneticisi', 'admin@cankus.local',  '$2y$10$Ck3JXOt3RtiGz4Lc3Ei5l.1M6mXW3/puA2GBZDsRd0YwYbYcCxKqO', 'admin'),
-  ('Damla Şimşek',      'damla@cankus.local',  '$2y$10$Ck3JXOt3RtiGz4Lc3Ei5l.1M6mXW3/puA2GBZDsRd0YwYbYcCxKqO', 'uye'),
-  ('Ece Kurucu',        'ece@cankus.local',    '$2y$10$Ck3JXOt3RtiGz4Lc3Ei5l.1M6mXW3/puA2GBZDsRd0YwYbYcCxKqO', 'uye');
+  ('Sistem Yöneticisi', 'admin@cankus.local',  '$2y$10$uWucTfdyKLo4YrhDfj8iWu2eKG3bG26cKFZWJ5jMxaMehRf2ndlLa', 'admin'),
+  ('Damla Şimşek',      'damla@cankus.local',  '$2y$10$oLFMROT90/HdKTJbWeElQeikR/hT1mx7sG5trFhCgYZH5mnFvee0G', 'uye'),
+  ('Ece Kurucu',        'ece@cankus.local',    '$2y$10$rK11Xc9hpw5yMSfnNd7eGuIo/A3PdjdwloF48sf2/LabdF1Qr5UiO', 'uye');
 
 INSERT INTO Yazilar (baslik, icerik, kullanici_id, kategori_id) VALUES
   ('Blog Sitemizi Neden Yaptık?',

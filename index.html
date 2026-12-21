@@ -72,7 +72,7 @@
 
         <aside class="hero-kart" aria-label="Platform istatistikleri">
           <h3>Platform Durumu</h3>
-          <p class="metin-soluk mb-0">Sistemdeki güncel içerik özeti:</p>
+          <p class="metin-soluk mb-0">Örnek verilerin içerik özeti:</p>
           <div class="sayac">
             <div>
               <strong>6</strong>
@@ -84,7 +84,7 @@
             </div>
             <div>
               <strong>3</strong>
-              <small>Kayıtlı üye</small>
+              <small>Örnek üye</small>
             </div>
           </div>
         </aside>
@@ -144,7 +144,7 @@
     <div class="container">
       <div class="bolum-basligi">
         <h2>İletişim &amp; Teklif Formu</h2>
-        <p>Sorularını, önerilerini veya iş birliği tekliflerini bize yazabilirsin.</p>
+        <p>Sorularını, önerilerini veya iş birliği tekliflerini bize yazabilirsin. Bu ön yüz demosunda form verileri gönderilmez veya kaydedilmez.</p>
       </div>
 
       
@@ -227,7 +227,7 @@
           </div>
 
           <div class="icerik-kutusu">
-            <h3>Form nasıl işleniyor?</h3>
+            <h3>Tam PHP sürümünde form nasıl işleniyor?</h3>
             <ol class="metin-soluk">
               <li>Alanlar tarayıcıda JavaScript ile doğrulanır.</li>
               <li>Geçerli veri <code>POST</code> yöntemiyle <code>islem.php</code> dosyasına gider.</li>
@@ -285,5 +285,5 @@
         integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
         crossorigin="anonymous"></script>
 <script src="script.js"></script>
-<script>document.addEventListener("submit",function(e){if(e.target.matches("form[data-dogrula]")){const valid=!e.defaultPrevented;e.preventDefault();if(valid){const p=e.target.querySelector(".form-genel-hata");p.classList.remove("gizli");p.textContent="Form doğrulandı. Bu ön yüz demosunda bilgiler sunucuya gönderilmedi.";}}});</script></body>
+<script>document.addEventListener("submit",function(e){if(e.target.matches("form[data-dogrula]")){const valid=!e.defaultPrevented;e.preventDefault();const status=e.target.querySelector(".form-genel-hata");status.removeAttribute("style");if(valid){const p=e.target.querySelector(".form-genel-hata");p.classList.remove("gizli");p.textContent="Form doğrulandı. Bu ön yüz demosunda bilgiler sunucuya gönderilmedi.";p.style.color="var(--renk-basari)";p.style.borderColor="var(--renk-basari)";p.style.background="rgba(5,150,105,.10)";const b=e.target.querySelector("button[type=submit]");b.disabled=false;b.textContent="Formu Doğrula";}}});</script></body>
 </html>
